@@ -2,8 +2,6 @@
 
 克制的 electerm 社交机器人：每天最多发 1 条（新 release 或新 blog），偶尔回复相关提及。内容用 LLM 润色（OpenAI 兼容接口），没有 LLM 时退回模板文案。
 
-[Electerm 文档](https://docs.electerm.org)
-
 ## 特点
 
 - **克制**：每天最多 1 条帖子；每天最多 `REPLIES_PER_DAY` 条回复（默认 3）；拿不准的提及直接跳过
